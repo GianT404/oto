@@ -66,3 +66,7 @@ desktop/src-tauri/binaries/oto-backend-*
 /.VSCodeCounter
 .b64
 .jks
+# Signing material
+*.b64
+*.jks
+*.keystore
